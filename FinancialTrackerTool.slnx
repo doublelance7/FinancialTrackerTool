@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FTT.API/FTT.API.csproj" />
+  <Project Path="FTT.Blazor/FTT.Blazor.csproj" />
+  <Project Path="FTT.Core/FTT.Core.csproj" />
+  <Project Path="FTT.Infrastructure/FTT.Infrastructure.csproj" />
+  <Project Path="FTT.Tests/FTT.Tests.csproj" />
+</Solution>
