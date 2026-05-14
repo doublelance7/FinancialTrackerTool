@@ -12,4 +12,8 @@
     <Folder Include="Repositories\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\FTT.Core\FTT.Core.csproj" />
+  </ItemGroup>
+
 </Project>

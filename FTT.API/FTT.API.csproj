@@ -14,4 +14,9 @@
     <Folder Include="Controllers\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\FTT.Core\FTT.Core.csproj" />
+    <ProjectReference Include="..\FTT.Infrastructure\FTT.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

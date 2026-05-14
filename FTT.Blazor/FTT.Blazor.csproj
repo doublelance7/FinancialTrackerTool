@@ -17,4 +17,8 @@
     <Folder Include="Services\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\FTT.Core\FTT.Core.csproj" />
+  </ItemGroup>
+
 </Project>
